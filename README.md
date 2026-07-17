@@ -180,7 +180,32 @@ docker compose down
 - CI/CD Pipeline
 
 ---
+## Future Improvements
 
+- Search
+- Pagination
+- Refresh Token Authentication
+- Email Verification
+- Password Reset
+- CI/CD Pipeline
+
+---
+
+## Screenshots
+
+### Swagger UI
+
+![Swagger UI](screenshots/swagger.png)
+
+### Docker Containers
+
+![Docker Containers](screenshots/docker.png)
+
+### Project Structure
+
+![Project Structure](screenshots/project.png)
+
+---
 ## Author
 
 **Vishal Sharma**
