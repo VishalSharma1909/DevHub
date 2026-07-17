@@ -1,0 +1,35 @@
+services:
+  db:
+    image: postgres:16
+    container_name: devhub_db
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: DevHub@123
+      POSTGRES_DB: DevHub
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    restart: always
+
+  api:
+    build: .
+    container_name: devhub_api
+
+    ports:
+      - "8000:8000"
+
+    env_file:
+      - .env
+
+    depends_on:
+      - db
+
+    restart: always
+
+volumes:
+  postgres_data:
